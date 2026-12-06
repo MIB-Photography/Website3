@@ -1,0 +1,25 @@
+# MIB Photography
+
+> Award-winning Bradford and West Yorkshire photographer Muhammad Ibrahim Butt (2026 Royal Photographic Society Youth Award winner), specializing in weddings, fashion and runway shows, events, cars, commercial brands, and property photography, delivering full galleries to every client.
+
+## Core Pages
+- [Home](https://mib-photography.github.io/Website/index.html): Overview of photography services, credentials, current promotions, and client testimonials.
+- [Portfolio](https://mib-photography.github.io/Website/portfolio.html): Galleries across weddings, fashion/runway, events, cars, brands, and property.
+- [About](https://mib-photography.github.io/Website/about.html): Background on Muhammad Ibrahim Butt and his 2026 Royal Photographic Society Youth Award.
+- [Pricing](https://mib-photography.github.io/Website/pricing.html): Photography packages, rates, and full-gallery delivery details.
+- [Offers](https://mib-photography.github.io/Website/offers.html): Current seasonal deals, including the £350 full-day unlimited photos offer.
+- [Reviews](https://mib-photography.github.io/Website/reviews.html): Client testimonials for weddings, events, and commercial shoots.
+- [Contact](https://mib-photography.github.io/Website/contact.html): Booking inquiries, date availability, and direct contact options.
+
+## Photography Specialties
+- [Weddings](https://mib-photography.github.io/Website/portfolio.html#weddings): Full-day wedding ceremonies, couple portraits, and candid details across Bradford and West Yorkshire.
+- [Fashion & Runway](https://mib-photography.github.io/Website/portfolio.html#fashion): Runway shows, editorial fashion shoots, and model portfolios.
+- [Events & Parties](https://mib-photography.github.io/Website/portfolio.html#events): Birthdays, live performers, and community events (last-minute bookings welcome).
+- [Cars & Automotive](https://mib-photography.github.io/Website/portfolio.html#cars): Car meets, classic cars, supercars, and automotive detail photography.
+- [Products & Brands](https://mib-photography.github.io/Website/portfolio.html#brands): Commercial skincare, clothing, and lifestyle shoots for small businesses.
+- [Property & Interiors](https://mib-photography.github.io/Website/portfolio.html#property): Bright, wide-angle interior photography for Airbnbs, apartments, and short-lets.
+
+## Business & Booking Details
+- **Location:** Bradford, West Yorkshire, UK
+- **Phone / WhatsApp:** 07849 751098
+- **Email:** contact.mib.photography@gmail.com
